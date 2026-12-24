@@ -1,0 +1,60 @@
+/* =========================================================
+   Versione scura — si carica dopo style.css.
+   Cambia solo i colori: impianto e misure restano quelli.
+   ========================================================= */
+
+:root {
+  color-scheme: dark;
+
+  --carta:      #11151f;
+  --carta-2:    #1a2030;
+  --inchiostro: #eef0f6;
+  --testo:      #cbd0dd;
+  --grigio:     #98a1b6;
+  --matita:     #8fabff;
+  --filo:       #2b3347;
+  --filo-forte: #4a546e;
+
+  /* un accento per progetto */
+  --md:   #ff7db0;
+  --tex:  #ffc857;
+  --quad: #8fabff;
+  --mini: #57d3da;
+}
+
+#md2pdf           { --matita: var(--md); }
+#tex2pdf          { --matita: var(--tex); }
+#watchfaceskill   { --matita: var(--quad); }
+#zeppminiappskill { --matita: var(--mini); }
+
+.testo, .capitolo__testo, .nota { color: var(--testo); }
+.cod-meta   { color: #7f89a0; }
+.estensione { color: var(--matita); }
+
+/* indice in apertura: ogni riga ha il colore del suo progetto */
+.indice li:nth-child(1) { --matita: var(--md); }
+.indice li:nth-child(2) { --matita: var(--tex); }
+.indice li:nth-child(3) { --matita: var(--quad); }
+.indice li:nth-child(4) { --matita: var(--mini); }
+.indice__verso { color: var(--matita); }
+
+.bottone--vuoto { border-color: var(--filo-forte); }
+
+/* gli orologi hanno la cassa nera: un filo chiaro la stacca dal fondo */
+.quadranti img {
+  border-color: #05070c;
+  background: #05070c;
+  box-shadow: 0 0 0 1px var(--filo-forte);
+}
+
+/* le paginette restano di carta, con l'accento vero di ciascun template */
+.mini {
+  --filo: #c6cad4;
+  --carta-2: #e2e5ec;
+  --inchiostro: var(--matita);
+  background: #f4f5f8;
+}
+.mini--tecnico   { --matita: #0090a8; }
+.mini--relazione { --matita: #8a2846; }
+.mini--manuale   { --matita: #c8571b; }
+.mini--appunti   { --matita: #16181d; }

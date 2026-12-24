@@ -3,18 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MD2PDF e TEX2PDF — dalla sorgente alla pagina</title>
-<meta name="description" content="Due strumenti open source che trasformano Markdown e LaTeX in PDF impaginati, con template già pronti. Girano in locale.">
+<title>antann/progetti — strumenti PDF e skill AI per orologi Amazfit</title>
+<meta name="description" content="Quattro progetti open source: MD2PDF e TEX2PDF impaginano Markdown e LaTeX in PDF; due skill insegnano agli assistenti AI a creare quadranti e mini app per orologi Amazfit.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="MD2PDF e TEX2PDF — dalla sorgente alla pagina">
-<meta property="og:description" content="Due strumenti open source che trasformano Markdown e LaTeX in PDF impaginati, con template già pronti.">
+<meta property="og:title" content="Strumenti PDF e skill AI per orologi Amazfit">
+<meta property="og:description" content="Quattro progetti open source: due impaginano Markdown e LaTeX in PDF, due insegnano agli assistenti AI a costruire per gli orologi Amazfit.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/scuro.css">
+<meta name="theme-color" content="#11151f">
 </head>
 <body>
 
@@ -25,8 +27,8 @@
     <!-- MODIFICA QUI: profilo GitHub -->
     <a class="marchio" href="https://github.com/antann">antann<span class="marchio__barra">/</span>progetti</a>
     <nav class="menu" aria-label="Sezioni">
-      <a href="#md2pdf">MD2PDF</a>
-      <a href="#tex2pdf">TEX2PDF</a>
+      <a href="#strumenti-pdf">PDF</a>
+      <a href="#skill-ai">Skill AI</a>
       <!-- MODIFICA QUI: profilo GitHub -->
       <a href="https://github.com/antann" class="menu__esterno">GitHub&#8239;<span aria-hidden="true">&#8599;</span></a>
     </nav>
@@ -42,33 +44,44 @@
       <div class="colonna colonna--sorgente">
         <p class="etichetta">sorgente</p>
 <pre class="codice" aria-hidden="true"><span class="cod-meta">---</span>
-<span class="cod-chiave">titolo:</span> Dalla sorgente alla pagina
 <span class="cod-chiave">autore:</span> antann
-<span class="cod-chiave">template:</span> tecnico
+<span class="cod-chiave">progetti:</span> 4
+<span class="cod-chiave">licenza:</span> MIT
 <span class="cod-meta">---</span>
 
-<span class="cod-segno"># </span>Dalla sorgente alla pagina
+<span class="cod-segno"># </span>Dalla sorgente alla pagina,
+e al polso
 
-Due strumenti che trasformano
-testo marcato in <span class="cod-segno">**</span>PDF impaginati<span class="cod-segno">**</span>,
-con template già pronti.<span class="cursore"></span></pre>
+Due strumenti impaginano testo
+marcato in <span class="cod-segno">**</span>PDF<span class="cod-segno">**</span>.
+
+Due skill insegnano agli assistenti
+AI a costruire per gli
+<span class="cod-segno">**</span>orologi Amazfit<span class="cod-segno">**</span>.<span class="cursore"></span></pre>
       </div>
 
       <div class="colonna colonna--pagina">
         <p class="etichetta">pagina</p>
-        <h1 class="titolone reso" style="--i:1">Dalla sorgente alla pagina</h1>
-        <p class="occhiello reso" style="--i:2">Due strumenti che trasformano testo marcato in PDF impaginati, con template già pronti. Girano sul tuo computer: nessun account, nessun caricamento di file.</p>
-        <p class="dati reso" style="--i:3">codice aperto · Windows, macOS, Linux · 4 template inclusi</p>
-        <p class="azioni reso" style="--i:4">
-          <a class="bottone" href="#md2pdf">Guarda MD2PDF</a>
-          <a class="bottone bottone--vuoto" href="#tex2pdf">Guarda TEX2PDF</a>
-        </p>
+        <h1 class="titolone reso" style="--i:1">Dalla sorgente alla pagina, e al polso</h1>
+        <p class="occhiello reso" style="--i:2">Due strumenti impaginano testo marcato in PDF. Due skill insegnano agli assistenti AI a costruire per gli orologi Amazfit. Tutto a codice aperto, con licenza MIT.</p>
+        <ul class="indice reso" style="--i:3">
+          <li><a href="#md2pdf"><span class="indice__nome">MD2PDF</span> <span class="indice__verso">.md &rarr; PDF</span></a></li>
+          <li><a href="#tex2pdf"><span class="indice__nome">TEX2PDF</span> <span class="indice__verso">.tex &rarr; PDF</span></a></li>
+          <li><a href="#watchfaceskill"><span class="indice__nome">WatchFaceSkill</span> <span class="indice__verso">immagine &rarr; quadrante</span></a></li>
+          <li><a href="#zeppminiappskill"><span class="indice__nome">ZeppMiniAppSkill</span> <span class="indice__verso">richiesta &rarr; mini app</span></a></li>
+        </ul>
       </div>
 
     </div>
   </section>
 
   <div id="progetti"></div>
+
+  <!-- ============ CAPITOLO: STRUMENTI PDF ============ -->
+  <section class="lastra lastra--capitolo" id="strumenti-pdf">
+    <h2 class="capitolo">Strumenti PDF</h2>
+    <p class="capitolo__testo">Girano sul tuo computer: nessun account, nessun caricamento di file. Windows, macOS, Linux.</p>
+  </section>
 
   <!-- ============ MD2PDF ============ -->
   <section class="lastra" id="md2pdf">
@@ -90,7 +103,7 @@ Testo normale, <span class="cod-segno">*</span>corsivo<span class="cod-segno">*<
 
       <div class="colonna colonna--pagina">
         <p class="etichetta">Markdown &rarr; PDF</p>
-        <h2 class="titolo">MD2PDF</h2>
+        <h3 class="titolo">MD2PDF</h3>
         <p class="testo">Apri un file Markdown, scegli un template, ottieni il PDF. L'anteprima si aggiorna mentre scrivi, così l'impaginazione la vedi prima di generare il documento.</p>
         <ul class="elenco">
           <li>Quattro template pronti, si cambia con un clic</li>
@@ -130,7 +143,7 @@ formule come $E = mc^2$.
 
       <div class="colonna colonna--pagina">
         <p class="etichetta">LaTeX &rarr; PDF</p>
-        <h2 class="titolo">TEX2PDF</h2>
+        <h3 class="titolo">TEX2PDF</h3>
         <p class="testo">Incolla il corpo del documento oppure un <code>.tex</code> completo: TEX2PDF riconosce da solo quale dei due gli hai dato e compila. Il motore Tectonic è incluso, quindi non serve installare una distribuzione TeX.</p>
         <ul class="elenco">
           <li>Editor con evidenziazione della sintassi</li>
@@ -152,8 +165,8 @@ formule come $E = mc^2$.
 
   <!-- ============ TEMPLATE ============ -->
   <section class="lastra lastra--template" id="template">
-    <p class="etichetta">gli stessi in tutti e due gli strumenti</p>
-    <h2 class="titolo titolo--centro">Quattro template</h2>
+    <p class="etichetta">gli stessi in MD2PDF e TEX2PDF</p>
+    <h3 class="titolo titolo--centro">Quattro template</h3>
 
     <ul class="griglia-template">
       <li class="scheda">
@@ -163,7 +176,7 @@ formule come $E = mc^2$.
           <span class="blocco"></span>
           <span class="riga"></span><span class="riga riga--media"></span>
         </div>
-        <h3>tecnico</h3>
+        <h4>tecnico</h4>
         <p>Documentazione e specifiche: titoli numerati, blocchi di codice, tabelle.</p>
       </li>
       <li class="scheda">
@@ -173,7 +186,7 @@ formule come $E = mc^2$.
           <span class="riga"></span><span class="riga"></span>
           <span class="riga"></span><span class="riga riga--corta"></span>
         </div>
-        <h3>relazione</h3>
+        <h4>relazione</h4>
         <p>Testo continuo per relazioni e rapporti: frontespizio, indice, note.</p>
       </li>
       <li class="scheda">
@@ -183,7 +196,7 @@ formule come $E = mc^2$.
           <span class="passo"><span class="pallino"></span><span class="riga riga--corta"></span></span>
           <span class="passo"><span class="pallino"></span><span class="riga riga--media"></span></span>
         </div>
-        <h3>manuale</h3>
+        <h4>manuale</h4>
         <p>Istruzioni passo passo: paragrafi brevi e numerazione delle procedure.</p>
       </li>
       <li class="scheda">
@@ -193,7 +206,7 @@ formule come $E = mc^2$.
           <span class="riga"></span><span class="riga riga--corta"></span>
           <span class="riga riga--media"></span>
         </div>
-        <h3>appunti</h3>
+        <h4>appunti</h4>
         <p>Impaginazione leggera per appunti e bozze: margini larghi, elenchi.</p>
       </li>
     </ul>
@@ -210,8 +223,128 @@ npm run dev</pre>
       </div>
       <div class="colonna colonna--pagina">
         <p class="etichetta">come si parte</p>
-        <h2 class="titolo">Si scarica e si apre</h2>
-        <p class="testo">Nessun servizio da attivare e nessun file che esce dal tuo computer: i due progetti si installano in locale e lavorano solo lì. Le istruzioni complete, con gli script di avvio per Windows, stanno nel README di ciascun repository.</p>
+        <h3 class="titolo">Si scarica e si apre</h3>
+        <p class="testo">Nessun servizio da attivare e nessun file che esce dal tuo computer: i due strumenti si installano in locale e lavorano solo lì. Le istruzioni complete, con gli script di avvio per Windows, stanno nel README di ciascun repository.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAPITOLO: SKILL AI ============ -->
+  <section class="lastra lastra--capitolo" id="skill-ai">
+    <h2 class="capitolo">Skill per assistenti AI</h2>
+    <p class="capitolo__testo">Una skill è una cartella di istruzioni, script e modelli che il tuo assistente legge prima di lavorare. Queste due riguardano Zepp OS, il sistema degli orologi Amazfit, e funzionano con Claude, ChatGPT/Codex, Gemini, Cursor e altri.</p>
+  </section>
+
+  <!-- ============ WATCHFACESKILL ============ -->
+  <section class="lastra" id="watchfaceskill">
+    <div class="colonne">
+
+      <div class="colonna colonna--sorgente">
+        <p class="etichetta">quello che gli dai</p>
+        <img class="immagine-sorgente" src="assets/img/notte-sorgente.webp" width="680" height="680" loading="lazy" alt="Illustrazione di partenza: una baita innevata di notte, con un abete illuminato, montagne e luna.">
+<pre class="codice codice--breve"><span class="cod-segno">&gt; </span>Fammi un quadrante per il mio
+Amazfit Active 2 da <span class="cod-chiave">notte.png</span>:
+ora digitale su pannello scuro,
+data, battito e passi,
+con la neve che cade.</pre>
+      </div>
+
+      <div class="colonna colonna--pagina">
+        <p class="etichetta">Immagine &rarr; quadrante</p>
+        <h3 class="titolo">WatchFace<wbr>Skill</h3>
+        <p class="testo">Dai all'assistente una foto o un'illustrazione e il modello dell'orologio. La skill gli fa mettere l'ora e i dati dove si leggono bene, mostrarti le anteprime e preparare il progetto da installare.</p>
+        <ul class="quadranti">
+          <li><img src="assets/img/quadrante-animato.webp" width="466" height="466" loading="lazy" alt="Quadrante digitale con ora, meteo, data, battito e passi sopra la baita, mentre nevica."><span>animato</span></li>
+          <li><img src="assets/img/quadrante-analogico.webp" width="466" height="466" loading="lazy" alt="La stessa illustrazione con lancette dorate, data e passi."><span>analogico</span></li>
+          <li><img src="assets/img/quadrante-sempre-acceso.webp" width="466" height="466" loading="lazy" alt="Versione per lo schermo sempre acceso: solo ora e data, in contorno su fondo nero."><span>sempre acceso</span></li>
+        </ul>
+        <ul class="elenco">
+          <li>Ora digitale o analogica, data, battito, passi e meteo</li>
+          <li>Animazioni: neve, fiamma, luci dell'albero, finestre illuminate</li>
+          <li>Schermo sempre acceso con meno del 10% dei pixel accesi</li>
+          <li>Anteprime e controlli prima di installare</li>
+        </ul>
+        <p class="nota">Per schermi tondi con Zepp OS 2.0 o successivo. La compilazione è verificata per l'Active 2; gli altri modelli sono da provare.</p>
+        <p class="stack">Python · Pillow · Node</p>
+        <p class="azioni">
+          <!-- MODIFICA QUI: indirizzo del repository WatchFaceSkill -->
+          <a class="bottone" href="https://github.com/antann/WatchFaceSkill">Codice su GitHub&#8239;<span aria-hidden="true">&#8599;</span></a>
+          <!-- MODIFICA QUI: pagina delle release -->
+          <a class="bottone bottone--vuoto" href="https://github.com/antann/WatchFaceSkill/releases">Scarica&#8239;<span aria-hidden="true">&#8599;</span></a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ ZEPPMINIAPPSKILL ============ -->
+  <section class="lastra" id="zeppminiappskill">
+    <div class="colonne">
+
+      <div class="colonna colonna--sorgente">
+        <p class="etichetta">quello che gli chiedi</p>
+        <p class="estensione" aria-hidden="true">«…»</p>
+<pre class="codice codice--breve"><span class="cod-segno">&gt; </span>Fammi un'app per il mio
+Amazfit Active 2 che mi
+ricordi di bere ogni due ore.
+
+<span class="cod-segno">&gt; </span>Mostra il battito a cifre
+grandi, su un Bip 6.
+
+<span class="cod-segno">&gt; </span><span class="cod-chiave">zeus build</span> si ferma con
+"unconsistent stack size":
+trova il perché.</pre>
+      </div>
+
+      <div class="colonna colonna--pagina">
+        <p class="etichetta">Richiesta &rarr; mini app</p>
+        <h3 class="titolo">Zepp<wbr>MiniApp<wbr>Skill</h3>
+        <p class="testo">Su Zepp OS gli assistenti tendono a inventarsi le API e a confondere ciò che gira sull'orologio con ciò che gira sul telefono. Questa skill dà loro riferimenti con la fonte di ogni API, un'app da cui partire e i rimedi agli errori più comuni, alcuni scoperti su un orologio vero.</p>
+        <ol class="catena">
+          <li><strong>Progetto</strong> <span>parte dal modello, con i test sul computer</span> <em>zeus preview</em></li>
+          <li><strong>App Zepp</strong> <span>sul telefono, legge il codice QR</span> <em>installa</em></li>
+          <li><strong>Orologio</strong> <span>fa girare l'app, con sensori e dati salvati</span></li>
+        </ol>
+        <ul class="elenco">
+          <li>App di partenza «Daily Count»: contatore con obiettivo del giorno, passi e ultimi 7 giorni</li>
+          <li>Schermi tondi e quadrati, due lingue, nessuna dipendenza, test che girano in Node</li>
+          <li>Riferimenti su pagine, sensori, lavoro in background, notifiche, widget e schede</li>
+          <li>Tabella degli errori frequenti, ciascuno con causa e rimedio</li>
+          <li>Parte sul telefono facoltativa, dentro l'app Zepp: serve per Internet e impostazioni</li>
+        </ul>
+        <p class="nota">Per orologi con API_LEVEL 3.0 o successivo: GTR 4, Balance, Bip 6, Active 2, T-Rex 3 e altri. L'app di partenza compila per schermi tondi e quadrati, ma non è ancora stata provata al polso; gran parte dei riferimenti viene dalla documentazione ufficiale e non è stata provata.</p>
+        <p class="stack">JavaScript · Node.js 22 · zeus-cli</p>
+        <p class="azioni">
+          <!-- MODIFICA QUI: indirizzo del repository ZeppMiniAppSkill -->
+          <a class="bottone" href="https://github.com/antann/ZeppMiniAppSkill">Codice su GitHub&#8239;<span aria-hidden="true">&#8599;</span></a>
+          <!-- MODIFICA QUI: aggiungere "Scarica" quando esce la prima release -->
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ COME SI INSTALLA UNA SKILL ============ -->
+  <section class="lastra">
+    <div class="colonne">
+      <div class="colonna colonna--sorgente">
+        <p class="etichetta">esempio con Claude Code</p>
+<pre class="codice codice--breve" aria-hidden="true">git clone &lt;repository&gt;
+mkdir -p ~/.claude/skills
+cp -r &lt;repository&gt;/skills/* \
+  ~/.claude/skills/</pre>
+      </div>
+      <div class="colonna colonna--pagina">
+        <p class="etichetta">come si parte</p>
+        <h3 class="titolo">Si copia e si chiede</h3>
+        <p class="testo">Copi la cartella della skill dove il tuo assistente la cerca, poi chiedi quello che ti serve, in italiano o in un'altra lingua.</p>
+        <dl class="posti">
+          <div><dt>Claude Code</dt><dd>~/.claude/skills/</dd></div>
+          <div><dt>Codex CLI</dt><dd>~/.agents/skills/</dd></div>
+          <div><dt>Gemini CLI</dt><dd>~/.gemini/skills/</dd></div>
+          <div><dt>Cursor</dt><dd>&lt;progetto&gt;/.cursor/skills/</dd></div>
+        </dl>
+        <p class="testo">Per portare il risultato sull'orologio servono anche Node.js 22, un account sviluppatore Zepp e l'app Zepp in modalità sviluppatore; per i quadranti, Python 3.9 o successivo. Le istruzioni complete, anche per le app Claude e ChatGPT, stanno nei README, in inglese.</p>
         <p class="azioni">
           <!-- MODIFICA QUI: profilo GitHub -->
           <a class="bottone" href="https://github.com/antann">Tutti i progetti&#8239;<span aria-hidden="true">&#8599;</span></a>
@@ -223,7 +356,7 @@ npm run dev</pre>
 </main>
 
 <footer class="pieno">
-  <p>Progetti personali a codice aperto.</p>
+  <p>Progetti personali a codice aperto. Zepp, Zepp OS e Amazfit sono marchi di Zepp Health, che non è collegata a questi progetti.</p>
   <p><!-- MODIFICA QUI: profilo GitHub --><a href="https://github.com/antann">github.com/antann</a></p>
 </footer>
 

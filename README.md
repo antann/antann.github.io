@@ -4,8 +4,8 @@ Vetrina dei miei progetti open source, pubblicata su GitHub Pages.
 
 **→ [antann.github.io](https://antann.github.io/)**
 
-Pagina singola, statica, senza dipendenze: tre file (`index.html`, `assets/style.css`,
-`assets/main.js`). L'impianto grafico mette a confronto due colonne — il *sorgente* in
+Pagina singola, statica, senza dipendenze: HTML, due fogli di stile e poche righe di
+JavaScript. L'impianto grafico mette a confronto due colonne — il *sorgente* in
 monospazio a sinistra, la *pagina composta* a destra — perché è esattamente ciò che fanno
 i progetti presentati.
 
@@ -39,9 +39,23 @@ installare una distribuzione TeX.
 Stack: React · Vite · Node · Tectonic
 [Codice](https://github.com/antann/TEX2PDF) · [Release](https://github.com/antann/TEX2PDF/releases)
 
+### WatchFaceSkill — immagine → quadrante
+
+Skill per assistenti AI: da una foto o un'illustrazione a un quadrante per orologi Amazfit
+con Zepp OS.
+
+[Codice](https://github.com/antann/WatchFaceSkill) · [Release](https://github.com/antann/WatchFaceSkill/releases)
+
+### ZeppMiniAppSkill — richiesta → mini app
+
+Skill per assistenti AI: app che girano sugli orologi Amazfit con Zepp OS, con riferimenti
+alle API e un'app da cui partire.
+
+[Codice](https://github.com/antann/ZeppMiniAppSkill)
+
 ## I quattro template
 
-Identici nei due strumenti:
+Identici in MD2PDF e TEX2PDF:
 
 | template | uso |
 |---|---|
@@ -50,7 +64,7 @@ Identici nei due strumenti:
 | **manuale** | istruzioni passo passo: paragrafi brevi, numerazione delle procedure |
 | **appunti** | impaginazione leggera per appunti e bozze: margini larghi, elenchi |
 
-Entrambi i progetti girano in locale: nessun account, nessun file caricato da qualche
+I due strumenti PDF girano in locale: nessun account, nessun file caricato da qualche
 parte. Le istruzioni complete stanno nel README di ciascun repository.
 
 ## Questo sito
@@ -58,6 +72,8 @@ parte. Le istruzioni complete stanno nel README di ciascun repository.
 ```
 index.html          pagina unica
 assets/style.css    foglio di stile (nomi delle classi in italiano)
+assets/scuro.css    colori della versione scura, caricato dopo style.css
+assets/img/         immagini dei quadranti
 assets/main.js      composizione all'apertura, ~15 righe, nessuna dipendenza
 assets/favicon.svg
 .nojekyll           disattiva Jekyll: i file sono serviti così come sono
