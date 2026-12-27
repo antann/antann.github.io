@@ -51,7 +51,7 @@ con Zepp OS.
 Skill per assistenti AI: app che girano sugli orologi Amazfit con Zepp OS, con riferimenti
 alle API e un'app da cui partire.
 
-[Codice](https://github.com/antann/ZeppMiniAppSkill)
+[Codice](https://github.com/antann/ZeppMiniAppSkill) · [Release](https://github.com/antann/ZeppMiniAppSkill/releases)
 
 ## I quattro template
 
